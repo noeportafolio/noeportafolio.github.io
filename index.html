@@ -228,7 +228,7 @@ footer{padding:26px 16px 34px;display:flex;justify-content:space-between;font-si
   <div class="mi-txt">
   <span class="hola aparece" data-t="mi-hola">lo que hago</span>
   <div class="num aparece">REELS</div>
-  <div class="fina aparece" data-t="mi-txt"><b>para marcas</b> de Estados Unidos, España, Panamá y México: salud, inmobiliaria, comida, deporte y marca personal.</div>
+  <div class="fina aparece" data-t="mi-txt"><b>para marcas</b> de Estados Unidos, España, Panamá y México: salud, belleza, inmobiliaria, comida, deporte y marca personal.</div>
   
   <p class="nota aparece" data-t="mi-nota">Vengo del diseño gráfico, por eso cuido la marca en cada cuadro.</p>
   </div>
@@ -261,9 +261,9 @@ footer{padding:26px 16px 34px;display:flex;justify-content:space-between;font-si
 <script>
 // ---------- Trabajos (cliente, qué se ve, sector) ----------
 const CAPITULOS=[
- ['salud','Salud y seguros','clínicas, estética y seguros que se entienden.',[
-  ['hype-cristal','Investigación clínica','B-roll 3D de cristal'],['whi4','Seguros','Subtítulos y color'],['claudia1','Seguros','Iconos animados'],['toplife6','Clínica','B-roll collage'],['menein','Clínica estética','B-roll'],['yasbel4','Seguros','B-roll de papel'],
-  ['luxe2','Estética láser','Animaciones profesionales'],['why3','Seguros','B-roll'],['why2','Seguros','Subtítulos animados'],['claudia3','Seguros','Edición y color']]],
+ ['salud','Salud y seguros','clínicas, estética, belleza y seguros que se entienden.',[
+  ['nova-errores','Clínica dental','Animaciones 3D'],['hype-cristal','Investigación clínica','B-roll 3D de cristal'],['judith-fin','Seguros','Animaciones profesionales'],['whi4','Seguros','Subtítulos y color'],['claudia1','Seguros','Iconos animados'],['toplife6','Clínica','B-roll collage'],['menein','Clínica estética','B-roll'],['yasbel4','Seguros','B-roll de papel'],
+  ['luxe2','Estética láser','Animaciones profesionales'],['kv-pestanas','Pestañas','Antes y después'],['why3','Seguros','B-roll'],['why2','Seguros','Subtítulos animados'],['claudia3','Seguros','Edición y color']]],
  ['casa','Casa y diseño','inmobiliarias, cocinas y espacios.',[
   ['indoma-duke','Inmobiliaria','Animaciones profesionales'],['gm-nuevo','Gabinetes','Edición y color'],['epk-airbnb','Rentas vacacionales','Animaciones profesionales'],['indoma-tarifa','Inmobiliaria','Animaciones profesionales'],['indoma-herencia','Inmobiliaria','B-roll de esculturas'],['tkw1','Cocinas','Producto'],['gm-cocina','Gabinetes','Producto'],['epk-beliving','Departamentos','Recorrido'],
   ['indoma-decisiones','Inmobiliaria','Gráficos animados'],['tkw3','Gabinetes a medida','Producto'],['gm-guardado','Gabinetes','Producto'],['epk-thehub','Espacios','Recorrido']]],
@@ -272,7 +272,7 @@ const CAPITULOS=[
  ['deporte','Deporte y movimiento','técnica, ritmo y energía.',[
   ['clan','Jiu-jitsu','Títulos detrás de la persona'],['sergio','Entrenador personal','Análisis de técnica'],['emilia','Fitness','Inicio de impacto'],['mitos','Aikido','Edición'],['danzas','Academia de danza','Edición']]],
  ['marca','Marcas y cultura','personas, ideas y lugares.',[
-  ['miranda','Marca personal','Edición'],['ol','Finanzas','Entrevista'],['acs','Debate','Entrevista'],['panama','Cultura','Fotos animadas'],['havana','Viajes','B-roll'],
+  ['escape','Escape room','Animaciones profesionales'],['miranda','Marca personal','Edición'],['ol','Finanzas','Entrevista'],['acs','Debate','Entrevista'],['panama','Cultura','Fotos animadas'],['bandera','Cultura','B-roll documental'],['havana','Viajes','B-roll'],
   ['veinte','Escuela','Animaciones profesionales'],['gamerlab','Videojuegos','Lanzamiento']]],
 ];
 const TRABAJOS=CAPITULOS.flatMap(c=>c[3].map(t=>[t[0],t[1],t[2],c[0]]));
@@ -345,7 +345,7 @@ final.addEventListener('pointermove',e=>{if(e.target.closest('.botones'))return;
 
 // ---------- Español / inglés ----------
 const EN={entrar:'tap to enter',nav1:'work',nav2:'about',nav3:"let's talk",hola:"hi, I'm Noé",h1:'Video editor',h2:'specialized in social media.',b1:'see the work',b2:"let's talk",
- 'mi-hola':'what I do','mi-txt':'<b>for brands</b> in the US, Spain, Panama and Mexico: health, real estate, food, sports and personal brands.',
+ 'mi-hola':'what I do','mi-txt':'<b>for brands</b> in the US, Spain, Panama and Mexico: health, beauty, real estate, food, sports and personal brands.',
  'mi-nota':"I come from graphic design, so I protect the brand in every frame.",
  'tr-hola':"what I've made",'tr-h':'Work',f0:'all',f1:'health & insurance',f2:'real estate',f3:'sports',f4:'food',f5:'brands & culture',
  'fin-hola':'shall we make it together?','fin-h':"Let's talk",'fin-txt':'your next reel starts here.','fin-b1':'email me','fin-cursor':'move your cursor'};
