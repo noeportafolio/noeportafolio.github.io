@@ -14,7 +14,7 @@ const CARPETAS=[
 ['pesa','Deporte','Sports','Deporte','Sports','Técnica, ritmo y energía.','Technique, rhythm and energy.',G,K,[
  ['clan','Jiu-jitsu','Jiu-jitsu','Títulos detrás de la persona','Titles behind the subject'],['sergio','Entrenador personal','Personal trainer','Análisis de técnica','Technique breakdown'],['emilia','Fitness','Fitness','Inicio de impacto','Impact opening']]],
 ['micro','Podcast y eventos','Podcast & events','Podcast','Podcast','Conversaciones, galas y escenario.','Conversations, galas and stage.',K,H,[
- ['podcast-1','Podcast','Podcast','Reel con animaciones','Animated reel'],['evento-gala','Evento','Event','Aniversario','Anniversary'],['comedia','Comediante','Comedian','Gira de teatro','Theater tour']]],
+ ['podcast-1','Podcast','Podcast','Reel con animaciones','Animated reel'],['galeria-arte','Galería de arte','Art gallery','Semana del arte','Art week'],['evento-gala','Evento','Event','Aniversario','Anniversary'],['comedia','Comediante','Comedian','Gira de teatro','Theater tour']]],
 ['estrella','Marcas y cultura','Brands & culture','Marcas','Brands','Personas, ideas y lugares.','People, ideas and places.',H,K,[
  ['escape','Escape room','Escape room','Animaciones profesionales','Motion graphics'],['amigo-secreto','Tienda de cultura','Culture shop','Fotos animadas','Animated photos'],['miranda','Marca personal','Personal brand','Edición','Editing'],['havana','Viajes','Travel','B-roll','B-roll'],['veinte','Escuela','School','Animaciones profesionales','Motion graphics']]]
 ];
